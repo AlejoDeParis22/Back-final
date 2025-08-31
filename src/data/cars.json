@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Toyota",
+    "description": "Hilux",
+    "code": "c02",
+    "price": 40000,
+    "stock": 1,
+    "category": "Camioneta",
+    "id": 1,
+    "status": true
+  },
+  {
+    "title": "Toyota",
+    "description": "Sw4",
+    "code": "c01",
+    "price": 50000,
+    "stock": 2,
+    "category": "Camioneta",
+    "id": 2,
+    "status": true
+  },
+  {
+    "title": "Honda",
+    "description": "Fit",
+    "code": "P01",
+    "price": 8000,
+    "stock": 2,
+    "category": "PA",
+    "id": 3,
+    "status": true
+  }
+]
